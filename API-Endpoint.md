@@ -1,6 +1,18 @@
 # 🌐 Endpoints de la API
 
-Todos los endpoints devuelven respuestas en JSON y usan `/films` y `/directors` como recursos principales.
+Todos los endpoints devuelven respuestas en JSON y usan `/films` y `/directors` como recursos principales.  
+⚠️ **Todos los endpoints (excepto login) requieren autenticación mediante token JWT.**
+
+## 🔐 Autenticación
+| Método | Endpoint         | Descripción                |
+|--------|------------------|----------------------------|
+| POST   | /api/auth/login  | Autenticación de usuario. Devuelve token JWT. |
+
+### 📌 Cómo usar el token
+Tras hacer login, añade el token en cada petición:
+```
+Authorization: Bearer {tu_token}
+```
 
 ## 🎞️ Películas (`/films`)
 | Método | Endpoint         | Descripción                |
