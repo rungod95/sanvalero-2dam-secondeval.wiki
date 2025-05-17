@@ -29,6 +29,9 @@
 2. Asegurarse de que la API esté levantada.
 3. Ejecutar la aplicación desde el IDE.
 
+## Enlace AWS Elastic IP
+ 1. http://ec2-44-218-249-120.compute-1.amazonaws.com
+
 ## Android (opcional)
 1. Abrir en Android Studio.
 2. Configurar permisos de Internet.
