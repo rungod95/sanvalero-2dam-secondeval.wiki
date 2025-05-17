@@ -19,13 +19,13 @@ Este repositorio contiene una desarrollo completa para la gestión de películas
 - JWT (Autenticación)
 
 ## 🔗 Secciones de la Wiki
-- [Instalación](Instala)
-- [Estructura del Proyecto](Estructura-del-Proyecto)
-- [Modelos de Datos](Modelos-de-Datos)
-- [Endpoints de la API](Endpoints-de-la-API)
-- [Tests](Tests)
-- [Despliegue](Despliegue)
-- [Autores y Créditos](Autores-y-Créditos)
+- [Instalación]
+- [Estructura del Proyecto]
+- [Modelos de Datos]
+- [Endpoints de la API]
+- [Tests]
+- [Despliegue]
+- [Autores y Créditos]
 
 ---
 
